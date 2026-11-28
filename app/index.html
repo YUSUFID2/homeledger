@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget</title>
+<meta name="description" content="HomeLedger is a household budget site: track income and expenses, set budgets per category, save toward goals, and read monthly reports. Runs entirely in the browser.">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">H</span>
+    <div class="brand-text">
+      <strong>HomeLedger</strong>
+      <span>Household budget, made simple</span>
+    </div>
+  </div>
+  <div class="month-nav">
+    <button id="prev-month" type="button" aria-label="Previous month">&lsaquo;</button>
+    <span id="month-label">November 2026</span>
+    <button id="next-month" type="button" aria-label="Next month">&rsaquo;</button>
+  </div>
+</header>
+<nav class="mainnav" id="mainnav" aria-label="Sections">
+  <a href="#/" data-route="">Dashboard</a>
+  <a href="#/transactions" data-route="transactions">Transactions</a>
+  <a href="#/budgets" data-route="budgets">Budgets</a>
+  <a href="#/goals" data-route="goals">Goals</a>
+  <a href="#/reports" data-route="reports">Reports</a>
+</nav>
+<main id="view"></main>
+<footer class="footer">
+  <span>HomeLedger keeps your data in this browser only (localStorage) — nothing leaves your device.</span>
+  <button id="reset-data" type="button">Reset sample data</button>
+</footer>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
